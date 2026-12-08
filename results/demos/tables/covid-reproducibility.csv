@@ -1,5 +1,5 @@
 model,quantity,"rel log WIS, seed 0","rel log WIS, seed 1",geometric mean
-counties + commuting,hospital census,1.079,1.115,1.097
+counties + commuting,hospital census,1.083,1.072,1.077
 "counties, no movement",hospital census,1.123,1.146,1.134
-counties + commuting,weekly deaths,0.997,1.019,1.008
+counties + commuting,weekly deaths,0.983,1.001,0.992
 "counties, no movement",weekly deaths,1.018,1.064,1.041
