@@ -12,7 +12,7 @@ and tables which are derived from those results.
 just setup        # or: cd analysis && uv sync
 ```
 
-The environment is pinned by `pyproject.toml` and `uv.lock` (`epymorph==2.0.0b1`, Python
+The environment is pinned by `pyproject.toml` and `uv.lock` (`epymorph==2.0.0`, Python
 3.12). Because the package is installed, a notebook can `import manuscript_analysis` from
 anywhere.
 
