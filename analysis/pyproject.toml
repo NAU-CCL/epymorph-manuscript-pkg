@@ -4,7 +4,7 @@ version = "1"
 description = "Executable analysis for the epymorph 2.0 manuscript: the two case studies and the software-landscape search."
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "epymorph==2.0.0b1",
+    "epymorph==2.0.0",
     "ipykernel==7.3.0",
     "joblib==1.6.0",
     "jupyterlab==4.6.4",

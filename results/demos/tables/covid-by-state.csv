@@ -1,7 +1,7 @@
 state,quantity,counties + commuting,"counties, no movement",no spatial structure,commuting / state,no movement / state,commuting / no movement
-CT,hospital census,0.137,0.144,0.118,1.103,1.161,0.949
-CT,weekly deaths,0.141,0.14,0.119,1.086,1.057,1.027
-MA,hospital census,0.124,0.131,0.103,1.05,1.09,0.964
-MA,weekly deaths,0.106,0.114,0.11,0.865,0.912,0.949
-NH,hospital census,0.215,0.227,0.187,1.085,1.118,0.97
-NH,weekly deaths,0.233,0.241,0.228,1.055,1.097,0.962
+CT,hospital census,0.136,0.144,0.118,1.087,1.161,0.936
+CT,weekly deaths,0.135,0.14,0.119,1.037,1.057,0.981
+MA,hospital census,0.125,0.131,0.103,1.076,1.09,0.987
+MA,weekly deaths,0.104,0.114,0.11,0.856,0.912,0.939
+NH,hospital census,0.217,0.227,0.187,1.084,1.118,0.97
+NH,weekly deaths,0.231,0.241,0.228,1.072,1.097,0.978
