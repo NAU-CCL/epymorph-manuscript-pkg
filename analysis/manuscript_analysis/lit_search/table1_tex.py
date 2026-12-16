@@ -52,7 +52,7 @@ LANGUAGE = {
 }
 
 # Marks, in PKGS order. "Y" is a filled circle; "" an empty one.
-#           epy fle met | spa pom odi lib pyp | sim pyr hhh epy2 sum epi
+#           epy fle met | spa pom odi lib pyp | sim pyr hhh epy2 sum epi  # codespell:ignore fle
 ROWS = [
     ("GROUP", "Automated data acquisition"),
     ("Surveillance time series",

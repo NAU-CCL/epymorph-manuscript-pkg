@@ -24,7 +24,7 @@ anywhere.
 |---|---|
 | `demo-flu.ipynb`, `demo-covid.ipynb` | the two case studies. |
 | `__main__.py` | the build (`just build`): the literature search, each notebook through papermill, then the checksums. `--runs-dir` puts the runs somewhere else |
-| `flu_inputs.py`, `covid_inputs.py` | each case study's data preparation scipt that does not use epymorph |
+| `flu_inputs.py`, `covid_inputs.py` | each case study's data preparation script that does not use epymorph |
 | `runs.py` | writes a run to disk, checks whether one is already there, reads it back |
 | `scoring.py` | the weighted interval score (WIS), interval coverage and relative WIS |
 | `plots.py` | custom plotting utils. draws each panel of a figure separately|
