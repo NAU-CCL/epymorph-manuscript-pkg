@@ -24,7 +24,7 @@ anywhere.
 |---|---|
 | `demo-flu.ipynb`, `demo-covid.ipynb` | the two case studies. |
 | `__main__.py` | the build (`just build`): the literature search, each notebook through papermill, then the checksums. `--runs-dir` puts the runs somewhere else |
-| `flu_inputs.py`, `covid_inputs.py` | each case study's data preparation scipt that does not use epymorph |
+| `flu_inputs.py`, `covid_inputs.py` | each case study's data preparation script that does not use epymorph |
 | `runs.py` | writes a run to disk, checks whether one is already there, reads it back |
 | `scoring.py` | the weighted interval score (WIS), interval coverage and relative WIS |
 | `plots.py` | custom plotting utils. draws each panel of a figure separately|
@@ -47,7 +47,7 @@ tables. If run interactively, a notebook shows its figures and tables but writes
 |---|---|---|
 | `multi-strata-empirical` | six age groups, mixing by the Mistry et al. contact matrix projected onto each state's age distribution | ~3-4 h |
 | `multi-strata-homogeneous` | six age groups, contact in proportion to the population size of each age group | ~3-4 h |
-| `single-strata` | one homogenous population, no age stratification | ~25 min |
+| `single-strata` | one homogeneous population, no age stratification | ~25 min |
 
 - **Season.** The 2025-26 influenza season across 51 jurisdictions. The simulation starts
   2025-09-13 and runs 38 weeks. After 10 burn-in weeks there are 25 forecast dates, from

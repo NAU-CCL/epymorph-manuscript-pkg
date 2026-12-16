@@ -1,0 +1,16 @@
+[codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+# Skipped, besides the usual git/cache/venv noise:
+#  - data/lit-search/raw, data/lit-search/decisions/screen-decisions.csv,
+#    results/lit-search/*.csv: archived PubMed/Lens.org bibliographic records
+#    (titles, journal abbreviations such as "Commun", "Surveill", "Ther")
+#  - manuscript/references.bib: exported bibliography with verbatim titles,
+#    abstracts and author names
+#  - manuscript/sn-*: vendored Springer Nature class and .bst files
+skip = .git,.git-meta,.gitignore,.gitattributes,.*cache,.venv,.tox,.eggs,*.egg-info,__pycache__,.ipynb_checkpoints,*.pdf,*.lock,*.npz,.codespellrc,*/data/lit-search/raw,*/screen-decisions.csv,*/results/lit-search/*.csv,*/references.bib,*/manuscript/sn-*
+check-hidden = true
+# Ignore embedded images in notebooks
+ignore-regex = ^\s*"image/\S+": ".*
+ignore-words-list =
+  # North Dakota state abbreviation in flu jurisdiction tables
+  nd

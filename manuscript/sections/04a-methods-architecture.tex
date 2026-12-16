@@ -86,7 +86,7 @@ The output objects of ADRIOs are validated before a simulation runs, so that dim
 
 Initialization of the compartment populations (i.e., specifying initial conditions) is handled by the same simulation-function machinery, through a family of initializers that distribute the local population into the compartments (i.e., state variables) at the start of a run. 
 These initializers range from fully explicit initial conditions to schemes that seed infection at chosen or randomly selected nodes, so that stochastic ensembles can be started from randomized initial locations and seed sizes when required.
-Of course, users can write their own custom initilizer functions. 
+Of course, users can write their own custom initializer functions. 
 
 \subsection{The simulation engine and plotting}
 
